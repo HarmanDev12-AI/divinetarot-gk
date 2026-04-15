@@ -1,0 +1,10 @@
+{
+  "name": "divinetarot-gk",
+  "version": "1.0.0",
+  "description": "Divine_Tarrot_GK — Daily cosmic guidance subscription landing page",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {}
+}

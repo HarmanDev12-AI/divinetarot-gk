@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DivineTarot.Gk — Daily Cosmic Guidance</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon">✦</span>
+      DivineTarot.Gk
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#reading">Card Reading</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#subscription">Subscription</a></li>
+      <li><a href="#about">About & Connect</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+    <h1>DivineTarot.Gk</h1>
+    <p class="subtitle">You don't need tarot because you're curious. You need it because something is weighing on you. Daily cosmic guidance, personalised just for you.</p>
+    <a href="#subscription" class="hero-cta">Begin Your Journey — ₹444/month</a>
+    <div class="scroll-hint">▾</div>
+  </section>
+
+  <section class="section" id="reading">
+    <div class="reading-section">
+      <div class="section-heading">
+        <h2>Draw Your Reading</h2>
+        <span class="ornament"></span>
+        <p class="sub">Choose a spread, then let the cards speak</p>
+      </div>
+      <div class="spread-selector" id="spreadSelector">
+        <button class="spread-btn active" data-spread="single">Single Card</button>
+        <button class="spread-btn" data-spread="threeCard">Past · Present · Future</button>
+        <button class="spread-btn" data-spread="celticCross">Celtic Cross</button>
+      </div>
+      <button class="draw-btn" id="drawBtn">✦ &nbsp;Reveal the Cards&nbsp; ✦</button>
+      <div class="reading-results" id="readingResults"></div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials">
+    <div class="testimonials-section">
+      <div class="section-heading">
+        <h2>It Actually Works</h2>
+        <span class="ornament"></span>
+        <p class="sub">✦ Real messages from real subscribers ✦</p>
+      </div>
+      <div class="carousel" id="carousel">
+        <button class="carousel-btn prev" id="prevBtn" aria-label="Previous">‹</button>
+        <button class="carousel-btn next" id="nextBtn" aria-label="Next">›</button>
+        <div class="carousel-track-wrap">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscription">
+    <div class="testimonials-section">
+      <div class="section-heading">
+        <h2>What You Receive</h2>
+        <span class="ornament"></span>
+        <p class="sub">✦ Every Day — Personalised Just For You ✦</p>
+      </div>
+      <div class="about-features">
+        <div class="feature-card"><div class="icon">🔮</div><h4>Daily Tarot Reading</h4><p>A fresh, personalised tarot message every morning — guiding your energy, decisions & mindset for the day ahead.</p></div>
+        <div class="feature-card"><div class="icon">✨</div><h4>Manifestation Switchword</h4><p>Your personal power word to speak, write & feel — attracting what you desire and shifting your vibration instantly.</p></div>
+        <div class="feature-card"><div class="icon">🎨</div><h4>Daily Lucky Colour</h4><p>Know your power colour every day — wear it, surround yourself with it, attract with it.</p></div>
+        <div class="feature-card"><div class="icon">🔢</div><h4>Daily Lucky Number</h4><p>Your lucky number to use for decisions, timings & manifestations all day long.</p></div>
+        <div class="feature-card"><div class="icon">⭐</div><h4>Weekly Forecast</h4><p>A full energy reading written just for YOU every week — prepare for what's coming, align with the cosmos.</p></div>
+        <div class="feature-card"><div class="icon">✅</div><h4>Cancel Anytime</h4><p>No lock-in. No hidden fees. Stay because you love it — and you will.</p></div>
+      </div>
+
+      <div class="section-heading" style="margin-top: 4rem;">
+        <h2>Why Subscription Wins</h2>
+        <span class="ornament"></span>
+      </div>
+
+      <div class="compare-table">
+        <div class="compare-col compare-old">
+          <h4>Private Sessions</h4>
+          <ul>
+            <li>₹500–₹2,000 per session</li>
+            <li>One day of guidance only</li>
+            <li>Book & wait every time</li>
+            <li>Finished in 1 hour</li>
+            <li>No follow-up</li>
+            <li>General reading</li>
+          </ul>
+        </div>
+        <div class="compare-col compare-new">
+          <h4>₹444 Subscription</h4>
+          <ul>
+            <li>₹444 for the whole month</li>
+            <li>30 days of daily guidance</li>
+            <li>Delivered by 9 AM daily</li>
+            <li>Entire month of support</li>
+            <li>Weekly forecast included</li>
+            <li>Personalised for YOU daily</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="compare-tagline">💛 Why pay ₹1,500 for one hour when ₹444 gives you the WHOLE month?</p>
+
+      <div class="section-heading" style="margin-top: 4rem;">
+        <h2>How to Join</h2>
+        <span class="ornament"></span>
+        <p class="sub">✦ 3 Simple Steps ✦</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Pay ₹444 via UPI</h4><p>Send ₹444 to the UPI ID below. Screenshot your payment confirmation — you'll need it!</p></div></div>
+        <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Send Screenshot on WhatsApp</h4><p>Send your payment screenshot on WhatsApp (link below) with your name & date of birth.</p></div></div>
+        <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Wake Up to Cosmic Clarity 🌅</h4><p>Your personalised daily guidance starts arriving by 9:00 AM tomorrow morning. Welcome to the cosmos! ✨</p></div></div>
+      </div>
+
+      <div class="payment-card">
+        <p class="upi-label">✦ Pay via UPI ✦</p>
+        <div class="upi-row">
+          <div class="upi-id-box" id="upiIdBox">aleenaarora28@okhdfcbank</div>
+          <button class="copy-btn" id="copyBtn" aria-label="Copy UPI ID">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyLabel">Copy</span>
+          </button>
+        </div>
+        <p class="account-name">Account: Vivek Srivastava</p>
+        <div class="divider"></div>
+        <p>After payment, WhatsApp your screenshot to</p>
+        <a href="https://wa.me/918437078861" target="_blank" rel="noopener" class="whatsapp-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          +91 84370 78861
+        </a>
+        <p>with your <strong>Name + Date of Birth</strong></p>
+      </div>
+
+      <p class="limited-spots">⚡ Limited Spots Available This Month ⚡</p>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="about-content">
+      <div class="section-heading">
+        <h2>About DivineTarot.Gk</h2>
+        <span class="ornament"></span>
+      </div>
+      <p style="font-style:italic; color: var(--purple-deep); font-size: 1.15rem; font-family: var(--font-script);">
+        "You don't need tarot because you're curious. You need it because something is weighing on you."
+      </p>
+      <p>Someone isn't responding the way they used to. You feel stuck and can't seem to move forward. You keep overthinking every decision about your future. You want real answers — but don't know where to find them.</p>
+      <p><strong style="color: var(--purple-deep);">That's exactly what this is for.</strong> Every morning you'll receive guidance completely personalised to <em>you</em> — based on your birth details and your tarot — so you always know what to do, what to say, where to go, and what to let go of.</p>
+      <p style="color: var(--purple);">No more guessing. No more spiralling. Just clarity — every single day. ✦</p>
+
+      <div class="socials-block">
+        <div class="socials-heading">
+          <span class="ornament small"></span>
+          <h3>Want to connect or reach out?</h3>
+          <p class="sub">Find us on your favourite platform ✦</p>
+        </div>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/divinetarot.gk?igsh=a2d5bWUyaGRsbmNj" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://wa.me/918437078861" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="cardModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕</button>
+      <img class="modal-card-img" id="modalImg" src="" alt="" />
+      <h3 id="modalName"></h3>
+      <div class="meaning-block"><div class="meaning-label">Upright</div><div class="meaning-text" id="modalUpright"></div></div>
+      <div class="meaning-block"><div class="meaning-label">Reversed</div><div class="meaning-text" id="modalReversed"></div></div>
+      <div class="meaning-block"><div class="meaning-label">Description</div><div class="meaning-text" id="modalDesc"></div></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="chatModal">
+    <div class="modal-content" style="max-width: 480px;">
+      <button class="modal-close" id="chatClose">✕</button>
+      <img id="chatImg" src="" alt="Chat proof" style="width:100%; border-radius:16px; margin-top: 0.5rem; box-shadow: var(--clay-shadow-sm);" />
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard ✓</div>
+
+  <footer class="footer">
+    <p><span class="footer-brand">DivineTarot.Gk</span> &nbsp;·&nbsp; Daily Cosmic Guidance · Made with ✦ in India</p>
+    <p style="margin-top:0.5rem; font-size: 0.78rem;">For entertainment and self-reflection purposes</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

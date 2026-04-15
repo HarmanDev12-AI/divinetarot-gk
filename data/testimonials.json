@@ -1,0 +1,9 @@
+{
+  "testimonials": [
+    { "id": 1, "name": "Aanya S.", "avatar": "/images/testimonials/avatar1.jpg", "initials": "AS", "rating": 5, "quote": "pehle mujhe doubt tha but ab i can't imagine my mornings without your reading — it gives me clarity + calm. Best decision I made this month.", "chatImage": "/images/testimonials/chat1.jpg" },
+    { "id": 2, "name": "Priya M.", "avatar": "/images/testimonials/avatar2.jpg", "initials": "PM", "rating": 5, "quote": "Just read today's message and I'm shocked. Kal jo tension thi woh exactly mention ki hai aaj ke reading mein. I'm literally addicted now.", "chatImage": "/images/testimonials/chat2.jpg" },
+    { "id": 3, "name": "Simran K.", "avatar": "/images/testimonials/avatar3.jpg", "initials": "SK", "rating": 5, "quote": "I was confused about one decision and your daily guidance said take the step don't delay. I did it and it actually worked in my favor. Thank you honestly.", "chatImage": "/images/testimonials/chat3.jpg" },
+    { "id": 4, "name": "Manav R.", "avatar": "/images/testimonials/avatar4.jpg", "initials": "MR", "rating": 5, "quote": "I swear mujhe laga coincidence hoga but nahi — 3 din se same pattern chal raha hai jo reading mein aata hai wahi ho raha hai. Best investment ever.", "chatImage": "/images/testimonials/chat4.jpg" }
+  ],
+  "_instructions": "Edit this file to manage testimonials."
+}
